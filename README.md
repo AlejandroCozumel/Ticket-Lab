@@ -79,9 +79,3 @@ Use Spec Kit to add:
 ```text
 Ticket filtering and dashboard summary cards.
 ```
-
-See:
-
-```text
-/Users/usuario1/code/SSD/05-training-exercises/02-prepared-brownfield-lab.md
-```
